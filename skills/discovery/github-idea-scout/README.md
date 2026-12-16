@@ -28,6 +28,10 @@
 
 编辑 SKILL.md 的个人偏好一节，可以调整关注主题、每期数量、语言和排除项。
 
+## 兼容性
+
+遵循 agentskills.io 公开规范的 SKILL.md 格式，纯文本无脚本；需要能访问 GitHub 的网络环境。未在所有平台逐一验证，支持 Agent Skills 的工具可直接加载，普通聊天 AI 可作为附件使用。
+
 ## License
 
 MIT
