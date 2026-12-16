@@ -1,6 +1,11 @@
 ---
 name: github-idea-scout
 description: 从 GitHub 发现值得学习的热门项目和产品 idea 时使用，包括每周 GitHub 热门简报、查看 Trending、按主题寻找 Agent Skills 或 AI Agent 项目、评估一个仓库为什么热门，以及把热门项目缩小成一周能完成的小实验。也适用于银行方向的 idea 发现：公司银行、私人银行、科技与渠道运营、监管科技。用户说想从 GitHub 获得 idea、看看大家在做什么、做一份热门简报时，优先使用这个 skill。
+license: MIT
+compatibility: 需要能访问 GitHub 的网络环境；纯 SKILL.md，无脚本、无额外依赖。
+metadata:
+  author: Faye
+  version: "0.2"
 ---
 
 # GitHub Idea Scout
